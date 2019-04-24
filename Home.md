@@ -1,6 +1,7 @@
 Welcome to the Project-Tech wiki!
 
 # Blind Date
+
 ## Concept description
 Users can match with other users by looking at their interests, hobbies and the photos, videos and music they share. Profile pictures and other photos containing the users themselves can only be viewed after both users are matched and agree to see each other. Seeing each other is entirely optional. You could start chatting or even plan a date in the physical world without seeing each other beforehand. This concept, as the name suggests, is derived from blind dating.
 
@@ -22,6 +23,3 @@ Users can upload pictures or short video's to their accounts. However, pictures 
 
 ## Define playful user interactions
 * Send stories to matched user ()
-
-
-* 
