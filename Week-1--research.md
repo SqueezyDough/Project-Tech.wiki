@@ -13,7 +13,7 @@
 * Recommend to friend
 
 ## Define playful user interactions
-* Send stories to matched user ()
+* Send stories to matched user.
 
 ## Moodboard
 ![](https://github.com/SqueezyDough/Project-Tech/blob/master/images/BD_Moodboard.png?raw=true)
