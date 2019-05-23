@@ -16,7 +16,7 @@
 * Send stories to matched user.
 
 ## Moodboard
-![](https://github.com/SqueezyDough/Project-Tech/blob/master/images/BD_Moodboard.png?raw=true)
+![](https://github.com/SqueezyDough/Project-Tech/blob/master/lib/upload/BD_Moodboard.png?raw=true)
 
 ## Style tile
-![](https://github.com/SqueezyDough/Project-Tech/blob/master/images/BD_Style_tile.png?raw=true)
+![](https://github.com/SqueezyDough/Project-Tech/blob/master/lib/upload/BD_Style_tile.png?raw=true)
