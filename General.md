@@ -24,6 +24,9 @@ Salt basically is a string of some random characters which are added to the plai
 * [https://ejs.co](https://ejs.co)
 * [https://pugjs.org/api/getting-started.html](https://pugjs.org/api/getting-started.html)
 
+### Forms
+* [https://www.npmjs.com/package/body-parser](https://www.npmjs.com/package/body-parser)
+
 ### Database and schemas
 * [https://docs.mongodb.com/manual/installation/](https://docs.mongodb.com/manual/installation/)
 * [https://docs.atlas.mongodb.com](https://docs.atlas.mongodb.com)
