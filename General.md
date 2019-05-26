@@ -23,6 +23,7 @@ Salt basically is a string of some random characters which are added to the plai
 * [http://handlebarsjs.com](http://handlebarsjs.com)
 * [https://ejs.co](https://ejs.co)
 * [https://pugjs.org/api/getting-started.html](https://pugjs.org/api/getting-started.html)
+* [https://webapplog.com/handlebars/](https://webapplog.com/handlebars/)
 
 ### Forms
 * [https://www.npmjs.com/package/body-parser](https://www.npmjs.com/package/body-parser)
@@ -38,3 +39,10 @@ Salt basically is a string of some random characters which are added to the plai
 #### Security and Authentication
 * [http://devsmash.com/blog/password-authentication-with-mongoose-and-bcrypt](http://devsmash.com/blog/password-authentication-with-mongoose-and-bcrypt)
 * [https://www.npmjs.com/package/bcrypt](https://www.npmjs.com/package/bcrypt)
+
+### Styling
+#### Sass
+* [https://sass-lang.com/documentation/](https://sass-lang.com/documentation/)
+
+#### Linter
+* [https://stylelint.io/user-guide/cli/](https://stylelint.io/user-guide/cli/)
