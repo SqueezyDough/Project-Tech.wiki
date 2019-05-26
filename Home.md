@@ -1,4 +1,4 @@
-![](https://github.com/SqueezyDough/Project-Tech/blob/master/lib/upload/blind_abstraction.io.png?)
+![](https://github.com/SqueezyDough/Project-Tech/blob/master/lib/upload/blind_abstraction.IO.png?)
 ###### A dating platform for the truly clever stuff
 
 # Table of contents
