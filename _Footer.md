@@ -1,2 +1,2 @@
-By the Squeeziest of Doughs 
+A project made by the Squeeziest of Doughs 
 ###### -- SqueezyDough --
