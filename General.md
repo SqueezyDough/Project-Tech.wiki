@@ -1,8 +1,10 @@
 Welcome to the Project-Tech wiki!
 
-# Blind Date
+# Table of contents
+1. [ Concept description ](#desc)
 
-## Concept description
+<a name="desc"></a>
+## 1. Concept description
 Users can match with other users by looking at their interests, hobbies and the photos, videos and music they share. Profile pictures and other photos containing the users themselves can only be viewed after both users are matched and agree to see each other. Seeing each other is entirely optional. You could start chatting or even plan a date in the physical world without seeing each other beforehand. This concept, as the name suggests, is derived from blind dating.
 
 Users can upload pictures or short video's to their accounts. However, pictures and videos containing faces will remain private until both users agree to see each other. The application will make an API call using face recognition to distinct faces, animals and objects. With this restriction users need te be creative in expressing who they are without exposing how they look.
@@ -29,6 +31,10 @@ Users can upload pictures or short video's to their accounts. However, pictures 
 
 ## Style tile
 ![](https://github.com/SqueezyDough/Project-Tech/blob/master/lib/upload/BD_Style_tile.png?raw=true)
+
+## Job stories
+* When I look for a match, I first want to see the things they like to do instead of seeing how they look, so I can pick someone strictly based on their interests.
+* When I have found a match, I want to request , so I...
 
 ## Hashing passwords
 Passwords should never be stored in the database as plain text. Instead, they should be encrypted. This is done using hashing.
