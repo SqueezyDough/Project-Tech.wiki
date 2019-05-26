@@ -5,5 +5,12 @@ I present to you my wiki for my new app
 ![](https://github.com/SqueezyDough/Project-Tech/blob/master/lib/upload/bb_logo.png?)
 
 # Table of contents
-1. [ Concept description ](#desc)
-2. [ User intentions ](#userint)
+1. [Competitive Analysis]()
+2. [Context and user interaction]()
+3. [Job stories]()
+4. [Persona]()
+5. [Design Specification]()
+6. [Application structure and methods]()
+7. [Packages and tools]()
+8. [My little workspace]()
+9. [Sources]()
