@@ -1,5 +1,5 @@
 ![](https://github.com/SqueezyDough/Project-Tech/blob/master/lib/upload/blind_abstraction.io.png?)
-###### A dating platform for the truly clever stuff
+###### A dating platform for faulty AIs, sentient stuff and broken things
 
 # Table of contents
 1. [Competitive Analysis]()
