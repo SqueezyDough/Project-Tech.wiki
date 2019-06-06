@@ -1,4 +1,4 @@
-![](https://github.com/SqueezyDough/Project-Tech/blob/master/lib/upload/blind_abstraction.io.png?)
+![](https://github.com/SqueezyDough/Project-Tech/blob/master/lib/upload/orbitai.png?)
 ###### A dating platform for faulty AIs, sentient stuff and broken things
 
 # Table of contents
